@@ -1,0 +1,32 @@
+name: GitHub Release
+
+# The build pipeline pushes a new latest.json + package here. This turns that
+# push into a GitHub Release, so people can download the .zxp from a page.
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Create the release for this version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="$(jq -r .version latest.json)"
+          pkg="packages/$(jq -r .package latest.json)"
+          [ -f "$pkg" ] && [ -f "$pkg.sha256" ] && [ -f "$pkg.sig" ] || { echo "::error::$pkg or its .sha256/.sig is missing"; exit 1; }
+          if gh release view "v$v" >/dev/null 2>&1; then
+            echo "v$v is already released."
+            exit 0
+          fi
+          jq -r '.notes[]? | "- " + .' latest.json > notes.md
+          printf '\n**Install:** download the .zxp below and open it with [ZXP Installer](https://aescripts.com/learn/zxp-installer/). Installed panels update themselves.\n' >> notes.md
+          gh release create "v$v" "$pkg" "$pkg.sha256" "$pkg.sig" \
+            --title "BigHappy Launcher v$v" --notes-file notes.md --latest
