@@ -1,0 +1,11 @@
+{
+  "version": "0.4.22",
+  "package": "BigHappyLauncher_v0.4.22.zxp",
+  "sha256": "3c988330a3b2bc70066f35a70c23df14983db3c1570bb29493dd801a0ac20659",
+  "published": "2026-11-26T20:35:26Z",
+  "source": "4354d25ea15b35235727a5d820c24fc305648aa8",
+  "notes": [
+    "Updates now come from the public BigHappy release page, so every team member gets them automatically — no GitHub account or sign-in needed",
+    "If an update cannot be installed, the panel opens the release page where you can download the latest version"
+  ]
+}
