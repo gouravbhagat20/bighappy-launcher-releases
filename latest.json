@@ -1,19 +1,14 @@
 {
-  "version": "0.4.24",
-  "package": "BigHappyLauncher_v0.4.24.zxp",
-  "sha256": "a77e44c382344df22483be8ec26b87cf90a436da8595f6125c4c6dfef52f5e9a",
-  "published": "2026-11-29T07:31:14Z",
-  "source": "313c986e47584686727dd1c5f6aa97f3938736d9",
+  "version": "0.4.25",
+  "package": "BigHappyLauncher_v0.4.25.zxp",
+  "sha256": "ca9fe70db8dac74dbe0622638fb315081e18f871caaa4de88637b7bcd3563384",
+  "published": "2026-11-29T08:12:10Z",
+  "source": "276a574615ca166dd98f63936a101fa84ab6c867",
   "notes": [
-    "Curves: hover a preset to watch its motion on the tile, with timing marks that show where the move speeds up and slows down",
-    "A line above Apply shows which keyframes will change, for example Position · 2 keys · 10 frames, and warns when a selected key has no selected neighbour",
-    "Replay now runs at the real length of the selected keyframes, so you judge the easing at the speed it will have. Long previews can be stopped",
-    "New Value / Speed switch on the graph: see the curve as speed over time, like the speed graph in After Effects",
-    "Read easing loads the curve from two selected keyframes into the editor without changing them",
-    "Auto Apply on drag release: apply the curve each time you let go of a handle",
-    "Apply now sits right under the graph. Coordinates and Save preset fold away until you need them",
-    "The panel tells you when After Effects clips an overshooting Opacity curve at 0 or 100%",
-    "Projects tab: search your recent projects by name or folder. Each row keeps its version and revision visible, shows the folders that identify the project, and marks the one that is open",
-    "Smoother motion in the Curves tab: the graph glides to a new preset and the Value / Speed switch slides"
+    "Fixed: curve handles that would not move after a drag ended outside the panel",
+    "Curves: drag the Replay track to hold the preview on one frame, then adjust the curve and watch where the layer would be",
+    "The line above Apply now says Preview only after an edit and Applied once After Effects has the curve",
+    "Overshoot and Anticipate warn before you click Apply when Position needs Separate Dimensions",
+    "Projects tab: New project folds away so the current project and recent files sit at the top. The panel remembers your choice"
   ]
 }
