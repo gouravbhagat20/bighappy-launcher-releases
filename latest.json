@@ -1,14 +1,10 @@
 {
-  "version": "0.4.25",
-  "package": "BigHappyLauncher_v0.4.25.zxp",
-  "sha256": "ca9fe70db8dac74dbe0622638fb315081e18f871caaa4de88637b7bcd3563384",
-  "published": "2026-11-29T08:12:10Z",
-  "source": "276a574615ca166dd98f63936a101fa84ab6c867",
+  "version": "0.4.26",
+  "package": "BigHappyLauncher_v0.4.26.zxp",
+  "sha256": "f4cf155179a530a0d1bc113d821f736e86806d0e4f12b5962cb12f795a1bfc5b",
+  "published": "2026-11-29T08:18:16Z",
+  "source": "c0c44822620bb179ca9b08c4375238653ed587d4",
   "notes": [
-    "Fixed: curve handles that would not move after a drag ended outside the panel",
-    "Curves: drag the Replay track to hold the preview on one frame, then adjust the curve and watch where the layer would be",
-    "The line above Apply now says Preview only after an edit and Applied once After Effects has the curve",
-    "Overshoot and Anticipate warn before you click Apply when Position needs Separate Dimensions",
-    "Projects tab: New project folds away so the current project and recent files sit at the top. The panel remembers your choice"
+    "Curves: pressing Apply with no keyframes selected no longer covers the Apply button with an error message. The line above the button turns red and tells you what to select"
   ]
 }
