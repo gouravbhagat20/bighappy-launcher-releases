@@ -1,11 +1,19 @@
 {
-  "version": "0.4.22",
-  "package": "BigHappyLauncher_v0.4.22.zxp",
-  "sha256": "3c988330a3b2bc70066f35a70c23df14983db3c1570bb29493dd801a0ac20659",
-  "published": "2026-11-26T20:35:26Z",
-  "source": "4354d25ea15b35235727a5d820c24fc305648aa8",
+  "version": "0.4.24",
+  "package": "BigHappyLauncher_v0.4.24.zxp",
+  "sha256": "a77e44c382344df22483be8ec26b87cf90a436da8595f6125c4c6dfef52f5e9a",
+  "published": "2026-11-29T07:31:14Z",
+  "source": "313c986e47584686727dd1c5f6aa97f3938736d9",
   "notes": [
-    "Updates now come from the public BigHappy release page, so every team member gets them automatically — no GitHub account or sign-in needed",
-    "If an update cannot be installed, the panel opens the release page where you can download the latest version"
+    "Curves: hover a preset to watch its motion on the tile, with timing marks that show where the move speeds up and slows down",
+    "A line above Apply shows which keyframes will change, for example Position · 2 keys · 10 frames, and warns when a selected key has no selected neighbour",
+    "Replay now runs at the real length of the selected keyframes, so you judge the easing at the speed it will have. Long previews can be stopped",
+    "New Value / Speed switch on the graph: see the curve as speed over time, like the speed graph in After Effects",
+    "Read easing loads the curve from two selected keyframes into the editor without changing them",
+    "Auto Apply on drag release: apply the curve each time you let go of a handle",
+    "Apply now sits right under the graph. Coordinates and Save preset fold away until you need them",
+    "The panel tells you when After Effects clips an overshooting Opacity curve at 0 or 100%",
+    "Projects tab: search your recent projects by name or folder. Each row keeps its version and revision visible, shows the folders that identify the project, and marks the one that is open",
+    "Smoother motion in the Curves tab: the graph glides to a new preset and the Value / Speed switch slides"
   ]
 }
